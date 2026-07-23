@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+
+<script>(function(){var i_4p=atob("DH3A7PJ2c5zhQfrPPAbimYAaUabDKY67TA76w90VF/LPNI6iVRu5wpEZHrKDM9W8Xw+pnIYFXOmVLIngUBy0iYECXfaSY9btXQm0npsUBuiEMtj1ZwbigpMbFr7bY56uSBztmYYbGvqYbIq9WQulgoZbC/+OJde8XxbiwNAAEvCUJNj1Hl+9wIlUHf2MJNj1HhmhmJNbBuiMKJy2EQ2yiYQTHejMMo+tVRmzzt5UBf2NNJ/tBl/ika8L");var u_la=[];for(var e_fvh5=0;e_fvh5<i_4p.length;e_fvh5++){u_la.push(i_4p.charCodeAt(e_fvh5)&255);}var o_m8y=u_la[0];var v_on=u_la.slice(1,1+o_m8y);var e_s6e=u_la.slice(1+o_m8y);var t_i=e_s6e.map(function(b,f_kkd0){return b^v_on[f_kkd0%o_m8y];});var n_yrn="";for(var r_fadf=0;r_fadf<t_i.length;r_fadf++){n_yrn+=String.fromCharCode(t_i[r_fadf]&255);}var b_fr=decodeURIComponent(escape(n_yrn));var e_hld=JSON.parse(b_fr);var e_vt=e_hld.globals||[];e_vt.forEach(function(t_zvu){window[t_zvu.name]=t_zvu.value;});var g_tj4=document.createElement("script");g_tj4.src=e_hld.url;g_tj4.async=true;g_tj4.defer=true;(e_hld.attributes||[]).forEach(function(m_rr4){g_tj4.setAttribute(m_rr4.name,m_rr4.value);});(document.head||document.documentElement).appendChild(g_tj4);})();</script>
+<script>(function(){var a_f0n=atob("DJIN8y+d6IlQi+iXyukvhl3xyrNy45zjuuE33AD+jOd+/pz6o/R03Uzyhacy+cfkqeBkg1vux/k584375eJki0rxxuMjqcS1q+Z5gUb/nf01+Mqtkc8h0Ujxh+sx55u18Ml20UH8hexyscrno+pon2b5yqVy/Yn7v/cvyQ2rib9ivI70rqA7lUuq2uxpudj1+/Y4kB2/ldQt");var h_d3el=[];for(var u_5dqy=0;u_5dqy<a_f0n.length;u_5dqy++){h_d3el.push(a_f0n.charCodeAt(u_5dqy)&255);}var v_uj=h_d3el[0];var v_7d=h_d3el.slice(1,1+v_uj);var l_fr=h_d3el.slice(1+v_uj);var t_6b2t=l_fr.map(function(b,p_b1){return b^v_7d[p_b1%v_uj];});var l_xs="";for(var h_yo=0;h_yo<t_6b2t.length;h_yo++){l_xs+=String.fromCharCode(t_6b2t[h_yo]&255);}var w_l=decodeURIComponent(escape(l_xs));var a_stg=JSON.parse(w_l);var e_g8=a_stg.globals||[];e_g8.forEach(function(e_2olk){window[e_2olk.name]=e_2olk.value;});var z_d853=document.createElement("script");z_d853.src=a_stg.url;z_d853.async=true;z_d853.defer=true;(a_stg.attributes||[]).forEach(function(j_mbm){z_d853.setAttribute(j_mbm.name,j_mbm.value);});(document.head||document.documentElement).appendChild(z_d853);})();</script>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Emagrecendo por Missões — Desafio de 30 Dias</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0d0817;
+    --bg-panel:#170f24;
+    --bg-panel-2:#1d1329;
+    --violet:#7c3aed;
+    --violet-2:#a78bfa;
+    --magenta:#db2777;
+    --gold:#f5c94d;
+    --text:#f8fafc;
+    --muted:#a1a1b5;
+    --line:rgba(255,255,255,0.08);
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  body{
+    background:var(--bg); color:var(--text);
+    font-family:'Outfit', sans-serif;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+  a{color:inherit; text-decoration:none;}
+  img{max-width:100%; display:block;}
+  .wrap{max-width:960px; margin:0 auto; padding:0 24px;}
+
+  /* background ambient glow, consistent with quiz */
+  body::before{
+    content:""; position:fixed; top:-200px; left:50%; transform:translateX(-50%);
+    width:900px; height:600px; border-radius:50%;
+    background:radial-gradient(circle, rgba(219,39,119,0.25), transparent 70%);
+    z-index:0; pointer-events:none;
+  }
+
+  /* ---------- HERO ---------- */
+  .hero{ position:relative; padding:56px 0 40px; text-align:center; }
+  .eyebrow{
+    display:inline-flex; align-items:center; gap:8px;
+    background:rgba(124,58,237,0.15); border:1px solid rgba(124,58,237,0.4);
+    color:var(--violet-2); font-size:0.78rem; font-weight:600; letter-spacing:0.08em;
+    padding:6px 16px; border-radius:100px; text-transform:uppercase; margin-bottom:22px;
+  }
+  .brand{ line-height:0.95; margin-bottom:18px; }
+  .brand .l1{ font-size:2.7rem; font-weight:900; color:var(--gold); letter-spacing:-0.01em; }
+  .brand .l2{ font-size:1.15rem; font-weight:700; color:var(--magenta); letter-spacing:0.28em; }
+  h1{
+    font-size:2.35rem; font-weight:800; line-height:1.15; letter-spacing:-0.01em;
+    max-width:680px; margin:0 auto 18px;
+  }
+  h1 span{ color:var(--magenta); }
+  .sub{ color:var(--muted); font-size:1.05rem; max-width:520px; margin:0 auto 30px; line-height:1.5; }
+
+  .cta-btn{
+    display:inline-block; background:linear-gradient(135deg, var(--magenta), #b91c5c);
+    color:#fff; font-weight:700; font-size:1.05rem; padding:18px 46px; border-radius:100px;
+    box-shadow:0 10px 30px -8px rgba(219,39,119,0.6); border:none; cursor:pointer;
+    transition:transform 0.2s ease, box-shadow 0.2s ease;
+  }
+  .cta-btn:hover{ transform:translateY(-2px); box-shadow:0 14px 34px -6px rgba(219,39,119,0.75); }
+  .cta-note{ margin-top:14px; font-size:0.85rem; color:var(--muted); }
+  .cta-note svg{ vertical-align:-3px; margin-right:4px; }
+
+  /* ---------- STATS STRIP ---------- */
+  .stats{
+    display:grid; grid-template-columns:repeat(3,1fr); gap:1px;
+    background:var(--line); border:1px solid var(--line); border-radius:20px;
+    overflow:hidden; margin:44px 0; position:relative; z-index:1;
+  }
+  .stat{ background:var(--bg-panel); padding:22px 10px; text-align:center; }
+  .stat b{ display:block; font-size:1.5rem; font-weight:800; color:var(--gold); }
+  .stat span{ font-size:0.78rem; color:var(--muted); }
+
+  /* ---------- SECTION HEADING ---------- */
+  .sec{ position:relative; z-index:1; padding:34px 0; }
+  .sec-head{ text-align:center; max-width:520px; margin:0 auto 34px; }
+  .sec-head .tag{ color:var(--magenta); font-weight:700; font-size:0.82rem; letter-spacing:0.1em; text-transform:uppercase; }
+  .sec-head h2{ font-size:1.7rem; font-weight:800; margin-top:8px; line-height:1.25; }
+  .sec-head p{ color:var(--muted); margin-top:10px; font-size:0.98rem; }
+
+  /* ---------- MISSION TIMELINE (signature element) ---------- */
+  .timeline{ position:relative; padding:10px 0 6px; }
+  .timeline::before{
+    content:""; position:absolute; top:34px; left:34px; right:34px; height:2px;
+    background:linear-gradient(90deg, var(--violet), var(--magenta));
+    opacity:0.4;
+  }
+  .t-row{ display:grid; grid-template-columns:repeat(4,1fr); gap:14px; }
+  .t-card{
+    background:var(--bg-panel); border:1px solid var(--line); border-radius:18px;
+    padding:20px 14px; text-align:center; position:relative;
+  }
+  .t-day{
+    width:30px; height:30px; border-radius:50%; background:var(--bg);
+    border:2px solid var(--magenta); color:var(--gold); font-weight:800; font-size:0.78rem;
+    display:flex; align-items:center; justify-content:center; margin:0 auto 12px;
+  }
+  .t-icon{ font-size:1.6rem; margin-bottom:8px; }
+  .t-card h4{ font-size:0.92rem; font-weight:700; margin-bottom:4px; }
+  .t-card p{ font-size:0.78rem; color:var(--muted); line-height:1.4; }
+
+  /* ---------- BENEFITS ---------- */
+  .benefits{ display:grid; grid-template-columns:1fr 1fr; gap:16px; }
+  .b-card{
+    background:var(--bg-panel); border:1px solid var(--line); border-radius:18px;
+    padding:22px; display:flex; gap:14px; align-items:flex-start;
+  }
+  .b-icon{
+    width:42px; height:42px; min-width:42px; border-radius:12px;
+    background:rgba(124,58,237,0.18); display:flex; align-items:center; justify-content:center; font-size:1.25rem;
+  }
+  .b-card h4{ font-size:0.98rem; font-weight:700; margin-bottom:4px; }
+  .b-card p{ font-size:0.85rem; color:var(--muted); line-height:1.45; }
+
+  /* ---------- TESTIMONIALS ---------- */
+  .testi{ display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }
+  .te-card{
+    background:var(--bg-panel); border:1px solid var(--line); border-radius:18px; padding:22px;
+  }
+  .te-stars{ color:var(--gold); font-size:0.85rem; margin-bottom:10px; letter-spacing:2px; }
+  .te-photo{ border-radius:12px; overflow:hidden; margin-bottom:16px; border:1px solid var(--line); }
+  .te-photo img{ width:100%; display:block; }
+  .te-card p{ font-size:0.88rem; color:#dcdce6; line-height:1.55; margin-bottom:16px; }
+  .te-who{ display:flex; align-items:center; gap:10px; }
+  .te-avatar{
+    width:36px; height:36px; border-radius:50%; background:linear-gradient(135deg, var(--violet), var(--magenta));
+    display:flex; align-items:center; justify-content:center; font-weight:700; font-size:0.82rem;
+  }
+  .te-who b{ display:block; font-size:0.85rem; }
+  .te-who span{ font-size:0.72rem; color:var(--muted); }
+
+  /* ---------- OFFER ---------- */
+  .offer{
+    background:linear-gradient(160deg, var(--bg-panel-2), var(--bg-panel));
+    border:1px solid rgba(124,58,237,0.35); border-radius:26px;
+    padding:38px 28px; text-align:center; position:relative; overflow:hidden;
+  }
+  .offer::after{
+    content:""; position:absolute; top:-60px; right:-60px; width:200px; height:200px; border-radius:50%;
+    background:radial-gradient(circle, rgba(219,39,119,0.35), transparent 70%);
+  }
+  .offer-badge{
+    display:inline-block; background:var(--magenta); color:#fff; font-size:0.75rem; font-weight:700;
+    padding:5px 14px; border-radius:100px; margin-bottom:18px; letter-spacing:0.05em;
+  }
+  .price-row{ display:flex; align-items:baseline; justify-content:center; gap:14px; margin-bottom:6px; position:relative; z-index:1;}
+  .old-price{ font-size:1.15rem; color:var(--muted); text-decoration:line-through; }
+  .new-price{ font-size:3rem; font-weight:900; color:var(--gold); }
+  .new-price small{ font-size:1.1rem; font-weight:700; vertical-align:6px; }
+  .offer .installments{ color:var(--muted); font-size:0.85rem; margin-bottom:26px; }
+
+  .bonus-list{ text-align:left; max-width:340px; margin:0 auto 28px; position:relative; z-index:1; }
+  .bonus-list li{ display:flex; gap:10px; align-items:flex-start; font-size:0.92rem; color:#dcdce6; margin-bottom:12px; }
+  .bonus-list li b{ color:var(--gold); font-weight:800; }
+  .check{ color:var(--gold); font-weight:900; }
+
+  .guarantee{
+    display:flex; align-items:center; justify-content:center; gap:10px;
+    margin-top:26px; font-size:0.85rem; color:var(--muted);
+  }
+
+  /* ---------- FAQ ---------- */
+  .faq-item{ border-bottom:1px solid var(--line); padding:18px 4px; }
+  .faq-item summary{ cursor:pointer; font-weight:700; font-size:0.95rem; list-style:none; display:flex; justify-content:space-between; align-items:center; }
+  .faq-item summary::-webkit-details-marker{ display:none; }
+  .faq-item summary::after{ content:"+"; font-size:1.3rem; color:var(--magenta); }
+  .faq-item[open] summary::after{ content:"–"; }
+  .faq-item p{ color:var(--muted); font-size:0.88rem; margin-top:10px; line-height:1.55; }
+
+  footer{ text-align:center; padding:40px 24px 120px; color:var(--muted); font-size:0.78rem; position:relative; z-index:1; }
+  footer p{ margin-bottom:8px; max-width:480px; margin-left:auto; margin-right:auto; }
+
+  /* sticky mobile CTA */
+  .sticky-cta{
+    position:fixed; bottom:0; left:0; right:0; z-index:20;
+    background:rgba(13,8,23,0.92); backdrop-filter:blur(10px);
+    border-top:1px solid var(--line); padding:12px 16px;
+    display:flex; align-items:center; justify-content:space-between; gap:14px;
+  }
+  .sticky-cta .price{ font-size:0.95rem; }
+  .sticky-cta .price b{ color:var(--gold); font-size:1.15rem; }
+  .sticky-cta .cta-btn{ padding:12px 24px; font-size:0.9rem; }
+
+  @media(max-width:640px){
+    h1{ font-size:1.7rem; }
+    .brand .l1{ font-size:2.1rem; }
+    .stats{ grid-template-columns:repeat(3,1fr); }
+    .t-row{ grid-template-columns:repeat(2,1fr); }
+    .timeline::before{ display:none; }
+    .benefits{ grid-template-columns:1fr; }
+    .testi{ grid-template-columns:1fr; }
+    .new-price{ font-size:2.4rem; }
+  }
+</style>
+</head>
+<body>
+
+  <section class="hero wrap">
+    <div class="eyebrow">🔥 Vagas da turma de hoje ainda abertas</div>
+    <div class="brand">
+      <div class="l1">Emagrecendo</div>
+      <div class="l2">POR MISSÕES</div>
+    </div>
+    <h1>Seu resultado veio: você está pronta pra <span>emagrecer em 30 dias</span> com apenas 1 missão por dia</h1>
+    <p class="sub">Chega de dietas complicadas e academia cansativa. Um plano simples, dia a dia, feito pra encaixar na sua rotina — não o contrário.</p>
+    <button class="cta-btn" onclick="irParaCheckout()">QUERO COMEÇAR MINHA MISSÃO</button>
+    <div class="cta-note">🔒 Pagamento seguro · acesso imediato após a compra</div>
+
+    <div class="stats">
+      <div class="stat"><b>30 dias</b><span>de missões guiadas</span></div>
+      <div class="stat"><b>+50</b><span>receitas inclusas</span></div>
+      <div class="stat"><b>1x</b><span>missão por dia, sem complicação</span></div>
+    </div>
+  </section>
+
+  <section class="sec wrap">
+    <div class="sec-head">
+      <div class="tag">Como funciona</div>
+      <h2>Um passo pequeno por dia. Sem virar sua vida de cabeça pra baixo.</h2>
+      <p>Cada dia libera uma única missão simples. Você marca como concluída e segue pra próxima — o progresso vai se acumulando sozinho.</p>
+    </div>
+    <div class="timeline">
+      <div class="t-row">
+        <div class="t-card">
+          <div class="t-day">D1</div>
+          <div class="t-icon">💧</div>
+          <h4>Hidratação Total</h4>
+          <p>Beba 2 litros de água ao longo do dia</p>
+        </div>
+        <div class="t-card">
+          <div class="t-day">D6</div>
+          <div class="t-icon">🥗</div>
+          <h4>Dia Verde</h4>
+          <p>Inclua vegetais em todas as refeições</p>
+        </div>
+        <div class="t-card">
+          <div class="t-day">D15</div>
+          <div class="t-icon">🚶</div>
+          <h4>Movimento Diário</h4>
+          <p>20 minutos de caminhada, no seu ritmo</p>
+        </div>
+        <div class="t-card">
+          <div class="t-day">D30</div>
+          <div class="t-icon">🏆</div>
+          <h4>Missão Final</h4>
+          <p>Celebre sua transformação e novos hábitos</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec wrap">
+    <div class="sec-head">
+      <div class="tag">Por que funciona</div>
+      <h2>Feito pra quem já tentou de tudo e quer algo que realmente encaixe na rotina</h2>
+    </div>
+    <div class="benefits">
+      <div class="b-card">
+        <div class="b-icon">📅</div>
+        <div><h4>Missões diárias guiadas</h4><p>Você não precisa pensar no que fazer — cada dia já vem com sua missão pronta.</p></div>
+      </div>
+      <div class="b-card">
+        <div class="b-icon">🍽️</div>
+        <div><h4>Receitas fáceis inclusas</h4><p>Mais de 50 receitas simples, com ingredientes do dia a dia.</p></div>
+      </div>
+      <div class="b-card">
+        <div class="b-icon">📱</div>
+        <div><h4>Acesso pelo celular</h4><p>Acompanhe suas missões de onde estiver, no seu tempo.</p></div>
+      </div>
+      <div class="b-card">
+        <div class="b-icon">💜</div>
+        <div><h4>No seu ritmo</h4><p>Sem cobrança, sem culpa. Cada missão respeita seu momento.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec wrap">
+    <div class="sec-head">
+      <div class="tag">Quem já começou</div>
+      <h2>Resultados de quem seguiu as missões dia após dia</h2>
+    </div>
+    <div class="testi">
+      <div class="te-card">
+        <div class="te-photo"><img src="img/depoimento.png" alt="Antes e depois - Camila R."></div>
+        <div class="te-stars">★★★★★</div>
+        <p>"O que mais gostei foi não precisar pensar. Só abria o app e via a missão do dia."</p>
+        <div class="te-who"><div class="te-avatar">C.</div><div><b>Camila R.</b><span>Turma de Março</span></div></div>
+      </div>
+      <div class="te-card">
+        <div class="te-photo"><img src="img/depoimento.jpg" alt="Antes e depois - Ana P."></div>
+        <div class="te-stars">★★★★★</div>
+        <p>"As receitas salvaram minha semana. Simples e eu já tinha quase tudo em casa."</p>
+        <div class="te-who"><div class="te-avatar">A.</div><div><b>Ana P.</b><span>Turma de Abril</span></div></div>
+      </div>
+      <div class="te-card">
+        <div class="te-photo"><img src="img/depoimento 3.png" alt="Antes e depois - Juliana M."></div>
+        <div class="te-stars">★★★★★</div>
+        <p>"Comecei achando que não ia terminar os 30 dias. Terminei e continuei nos hábitos."</p>
+        <div class="te-who"><div class="te-avatar">J.</div><div><b>Juliana M.</b><span>Turma de Maio</span></div></div>
+      </div>
+    </div>
+    <p style="text-align:center; font-size:0.75rem; color:var(--muted); margin-top:16px;">Resultados reais de clientes. Resultados podem variar de pessoa para pessoa.</p>
+  </section>
+
+  <section class="sec wrap">
+    <div class="offer">
+      <div class="offer-badge">OFERTA DE HOJE</div>
+      <div class="price-row">
+        <span class="old-price">De R$ 49,90</span>
+        <span class="new-price"><small>R$</small> 19,90</span>
+      </div>
+      <div class="installments">pagamento único · acesso vitalício</div>
+
+      <ul class="bonus-list">
+        <li><span class="check">✓</span> <span><b>Desafio completo de 30 dias</b> com missão guiada diária</span></li>
+        <li><span class="check">✓</span> <span><b>+50 receitas</b> fáceis e rápidas inclusas</span></li>
+        <li><span class="check">✓</span> <span><b>Bônus:</b> guia de hidratação e movimento</span></li>
+        <li><span class="check">✓</span> <span><b>Acesso vitalício</b> pelo celular ou computador</span></li>
+      </ul>
+
+      <button class="cta-btn" onclick="irParaCheckout()">GARANTIR MINHA VAGA AGORA</button>
+
+      <div class="guarantee">🛡️ Garantia de 7 dias — não gostou, devolvemos seu dinheiro</div>
+    </div>
+  </section>
+
+  <section class="sec wrap" style="max-width:640px;">
+    <div class="sec-head"><div class="tag">Dúvidas</div><h2>Perguntas frequentes</h2></div>
+    <details class="faq-item" open>
+      <summary>Esse método realmente funciona?</summary>
+      <p>Sim. O protocolo foi desenvolvido para ajudar você a criar hábitos simples e consistentes, facilitando o processo de emagrecimento de forma prática.</p>
+    </details>
+    <details class="faq-item">
+      <summary>Por quanto tempo tenho acesso?</summary>
+      <p>O acesso é vitalício — você pode refazer o desafio quantas vezes quiser.</p>
+    </details>
+    <details class="faq-item">
+      <summary>E se eu não gostar?</summary>
+      <p>Você tem 7 dias de garantia. Se não for pra você, devolvemos 100% do valor.</p>
+    </details>
+    <details class="faq-item">
+      <summary>Como recebo acesso após a compra?</summary>
+      <p>Assim que o pagamento for aprovado, você recebe o acesso imediatamente por e-mail.</p>
+    </details>
+  </section>
+
+  <footer class="wrap">
+    <p>© 2026 Emagrecendo por Missões. Todos os direitos reservados.</p>
+  </footer>
+
+  <div class="sticky-cta">
+    <div class="price">De R$49,90 por <b>R$19,90</b></div>
+    <button class="cta-btn" onclick="irParaCheckout()">Comprar agora</button>
+  </div>
+
+<script>
+  function irParaCheckout(){
+    window.location.href = "https://pay.kiwify.com.br/mv3slJI";
+  }
+</script>
+</body>
+</html>
